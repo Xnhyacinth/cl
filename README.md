@@ -1,4 +1,4 @@
-> Research code for continual-learning experiments built on [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory). See `src/llamafactory/train/cl/`, `config/`, and `data/CL/`.
+> Research code for continual-learning experiments built on [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory). See `src/llamafactory/train/cl/` and `config/`. Benchmark datasets and development tests are not tracked in this repository; prepare datasets from the official benchmark sources.
 
 ![# LLaMA Factory](assets/logo.png)
 
