@@ -1,6 +1,6 @@
 
 
-export WANDB_API_KEY=4e6a6bf249cf37a7e9a124c83b13d00a8bb722dc
+# Set WANDB_API_KEY in the environment if Weights & Biases logging is enabled.
 num_gpus=${1:-"1"}
 echo "GPU counts: ${num_gpus}"
 gpus=${2:-"8"}
