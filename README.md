@@ -1,3 +1,5 @@
+> Research code for continual-learning experiments built on [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory). See `src/llamafactory/train/cl/`, `config/`, and `data/CL/`.
+
 ![# LLaMA Factory](assets/logo.png)
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/hiyouga/LLaMA-Factory?style=social)](https://github.com/hiyouga/LLaMA-Factory/stargazers)
